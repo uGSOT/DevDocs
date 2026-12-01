@@ -58,6 +58,18 @@
       "javascript",
       "frontend"
     ]
+  },
+  {
+    "id": 6,
+    "title": "Python Documentation",
+    "description": "Official Python documentation with tutorials, language references, and standard library guides.",
+    "url": "https://docs.python.org/3/",
+    "category": "Language",
+    "tags": [
+      "python",
+      "programming",
+      "backend"
+    ]
   }
 
 ]
