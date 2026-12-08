@@ -58,11 +58,17 @@
       "javascript",
       "frontend"
     ]
+  },
+  {
+    "id": 6,
+    "title": "Docker Cheat Sheet",
+    "description": "Quick reference for essential Docker commands including docker build, docker run, container management, and logs.",
+    "url": "documents/tools/docker-cheatsheet.md",
+    "category": "Tools",
+    "tags": [
+      "docker",
+      "containers",
+      "devops"
+    ]
   }
-
 ]
-
-json {
-  "title": "Tailwind CSS Basics",
-  "path": "documents/css/tailwind-basics.md"
-}
