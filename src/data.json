@@ -26,7 +26,7 @@
   {
     "id": 3,
     "title": "Node.js Docs",
-    "description": "Node.js® is a JavaScript runtime built on Chrome's V8 JavaScript engine.",
+    "description": "Node.js\u00ae is a JavaScript runtime built on Chrome's V8 JavaScript engine.",
     "url": "https://nodejs.org/en/docs/",
     "category": "Backend",
     "tags": [
@@ -58,11 +58,17 @@
       "javascript",
       "frontend"
     ]
+  },
+  {
+    "id": 6,
+    "title": "Tailwind CSS Basics",
+    "description": "Learn Tailwind CSS utility classes, responsive layouts, spacing, and styling fundamentals with practical examples.",
+    "url": "documents/tailwind-basics.md",
+    "category": "Frontend",
+    "tags": [
+      "tailwind",
+      "css",
+      "frontend"
+    ]
   }
-
 ]
-
-json {
-  "title": "Tailwind CSS Basics",
-  "path": "documents/css/tailwind-basics.md"
-}
